@@ -26,7 +26,7 @@ const ContactCard = () => {
         {/* FRONT */}
         <div className="absolute pt-1 w-full h-full flex flex-col justify-center items-center shadow-[#ff3c5f]/60 shadow-lg border-2 border-[#FF3C5F] rounded-xl [backface-visibility:hidden] bg-gradient-to-tr from-[#0a0a0a] via-[#1a1a1a] to-[#2a2a2a] text-white">
           <img
-            src="/public/shivam.jpg"
+            src="/shivam.jpg"
             alt="Logo"
             className="rounded-xl border-b-2 border-black/50 absolute top-0  w-full h-[85%]  object-fill drop-shadow-lg "
           />

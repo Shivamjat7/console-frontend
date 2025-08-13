@@ -165,7 +165,7 @@ const TechGuide = () => {
 
               <div className="flex flex-col md:flex-row md:items-start space-y-4 md:space-y-0 md:space-x-6 relative z-10">
                 <div className="text-4xl md:text-6xl text-center md:text-left group-hover:scale-110 transition-transform duration-300">
-                  <img src="/public/vscode_logo.png" className='w-16 h-16' alt="vscode logo" />
+                  <img src="/vscode_logo.png" className='w-16 h-16' alt="vscode logo" />
                 </div>
                 <div className="flex-1">
                   <h3 className="text-2xl md:text-3xl font-bold mb-4 text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-[#FF3C5F] group-hover:to-[#FF7A30] transition-all duration-300">Visual Studio Code (VS Code)</h3>
@@ -370,7 +370,7 @@ const TechGuide = () => {
                       className="group flex items-center gap-2 px-3 py-2 rounded-lg transition-all duration-300 hover:bg-gray-800 hover:scale-105 hover:shadow-lg active:scale-95"
                     >
                       <img
-                        src="/public/LeetCode_Logo.png"
+                        src="/LeetCode_Logo.png"
                         className="w-8 h-8 bg-black rounded-md transition-transform duration-300 "
                         alt="leetcode logo"
                       />
@@ -384,7 +384,7 @@ const TechGuide = () => {
                       className="group flex items-center gap-2 px-3 py-2 rounded-lg transition-all duration-300 hover:bg-gray-800 hover:scale-105 hover:shadow-lg active:scale-95"
                     >
                       <img
-                        src="/public/codeforces_logo.png"
+                        src="/codeforces_logo.png"
                         className="w-8 h-9 bg-black rounded-md transition-transform duration-300 "
                         alt="codeforces logo"
                       />
@@ -398,7 +398,7 @@ const TechGuide = () => {
                       className="group flex items-center gap-2 px-3 py-2 rounded-lg transition-all duration-300 hover:bg-gray-800 hover:scale-105 hover:shadow-lg active:scale-95"
                     >
                       <img
-                        src="/public/freecodecamp_logo.png"
+                        src="/freecodecamp_logo.png"
                         className="w-8 h-8 p-1 bg-black rounded-md transition-transform duration-300 "
                         alt="free code camp logo"
                       />
